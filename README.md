@@ -20,3 +20,4 @@ My career started in enterprise sales (closing $1M+ infrastructure deals), which
 
 - [LinkedIn](https://www.linkedin.com/in/lewismarka/)
 - [Substack](https://thegtmcode.substack.com/)
+- [Portfolio](https://mark-lewis-pmm.com)
